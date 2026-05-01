@@ -1,0 +1,108 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body {
+    background-color: #f0f0f0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mobile-frame {
+    width: 360px;
+    height: 640px;
+    background: radial-gradient(circle at top right, #fa06ea, #000 60%);
+    background-color: #0b021d; /* Base deep purple */
+    border-radius: 40px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+}
+
+/* Background Shapes */
+.hexagon {
+    position: absolute;
+    width: 80px;
+    height: 90px;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    filter: blur(2px);
+}
+.hex-blue { background: #00a2ff; top: 120px; left: 20px; transform: rotate(-15deg); }
+.hex-purple { background: #ff00ff; bottom: 100px; right: 40px; transform: rotate(15deg); opacity: 0.7; }
+
+/* Social Icons */
+.social-header { margin-top: 20px; color: white; word-spacing: 15px; opacity: 0.8; font-size: 14px; }
+
+/* Glass Card */
+.glass-card {
+    margin-top: 40px;
+    width: 90%;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 25px;
+    padding: 30px 20px;
+    color: white;
+    text-align: left;
+    z-index: 10;
+}
+
+.sub-text { font-size: 14px; opacity: 0.9; }
+.main-title { font-size: 42px; font-weight: 900; margin-bottom: 10px; }
+.role-text { color: #ff00ff; font-size: 22px; font-weight: 700; }
+.type-text { font-size: 12px; margin-bottom: 25px; opacity: 0.7; }
+
+/* Info Pills Grid */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.pill {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 10px;
+    border-radius: 50px;
+    font-size: 10px;
+    text-align: center;
+    border: 0.5px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Deadline Section */
+.deadline-box {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+}
+.deadline-box p { font-weight: 700; font-size: 16px; margin-bottom: 5px; }
+.deadline-box span { font-size: 10px; opacity: 0.6; }
+
+/* Footer - KachiCoder */
+.footer-link {
+    position: absolute;
+    bottom: 30px;
+    width: 85%;
+    background: rgba(109, 97, 97, 0.4);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    color: white;
+    font-size: 10px;
+}
+.kc-logo {
+    background: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+}
